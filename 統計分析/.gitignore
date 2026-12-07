@@ -1,0 +1,8 @@
+# Step 0 產生的資料（約 82 MB），請先執行 Step 0
+data/crashes_2018_2025.csv.gz
+data/pedestrians_2018_2025.csv.gz
+# notebook 執行時產生的結果表與圖
+*/results/
+*/figures/
+.ipynb_checkpoints/
+.DS_Store

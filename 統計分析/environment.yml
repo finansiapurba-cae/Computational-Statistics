@@ -1,0 +1,31 @@
+# 期末專題 Step 1–4 的執行環境
+# 建立：conda env create -f environment.yml
+# 註冊 Jupyter kernel：conda run -n roadsafety python -m ipykernel install --user --name roadsafety --display-name "Python (roadsafety)"
+name: roadsafety
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - scipy
+  - statsmodels
+  - patsy
+  - matplotlib
+  - geopandas
+  - openpyxl
+  - xlrd
+  - jupyterlab
+  - ipykernel
+  - nbclient
+  - nbformat
+  - markdown
+  - pymupdf
+  - pypdf
+  - pillow
+  - scikit-learn
+  - lightgbm
+  - pip
+  - pip:
+      - pymannkendall
+      - holidays
