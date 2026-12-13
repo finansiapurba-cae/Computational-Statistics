@@ -1,6 +1,6 @@
 # Statistical Analysis (Final Project, Steps 0–4)
 
-Code notebooks (`*_程式.ipynb`) and bilingual slides (`*_簡報_中英對照.pdf`) for the final project. All data are in the repository's `data/` folder.
+Code notebooks (`*_程式.ipynb`) for the final project. The bilingual slides (`Step*_簡報_中英對照.pdf`) are in the repository's [`slides/`](../slides/) folder. All data are in the repository's `data/` folder.
 
 ## Which question each step answers
 
