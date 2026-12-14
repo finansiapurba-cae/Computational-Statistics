@@ -1,0 +1,20 @@
+# Packages needed to run Full_Analysis_Journey.ipynb (the whole analysis, raw data -> results)
+#   pip install -r requirements.txt
+# Tested with Python 3.12 and the versions in brackets.
+#
+# pandas 2.3 is enough: the notebook switches on pandas' compact "str" text type
+# (pd.options.future.infer_string), which is the default in pandas 3.
+# Without it the raw files need far more memory than 8 GB.
+
+numpy>=2.0          # (2.5.4)  arrays and maths
+pandas>=2.3         # (2.3.3)  tables, grouping, Parquet I/O
+pyarrow>=15         # (26.0.1) Parquet files and the compact text type
+geopandas>=1.0      # (1.2.1)  township boundaries, point-in-polygon, neighbours
+shapely>=2.0        # (2.2.0)  geometry engine used by geopandas
+pyogrio>=0.7        # (0.13.0) reads the township shapefile
+scipy>=1.11         # (1.18.1) distributions, tests, optimisation, Gamma function
+statsmodels>=0.14   # (0.15.0) negative binomial (small data), ACF, seasonal decomposition
+pymannkendall>=1.4  # (1.4.3)  Mann-Kendall, Hamed-Rao and seasonal trend tests
+matplotlib>=3.8     # (3.11.2) figures
+jupyter             # run the notebook
+nbconvert>=7        # (7.17.2) run it from the command line
